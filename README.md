@@ -29,8 +29,8 @@ I build Python applications, REST APIs and data-driven solutions, with an intere
 ---
 
 ### 🛠️ Technical Toolkit
-* **Languages:** Python (FastAPI/Flask), C# (.NET), JavaScript (React), SQL.
-* **DevOps/Tools:** Git, Docker, Postman, PostgreSQL.
+* **Languages:** Python (FastAPI/Flask), C#, JavaScript (React), SQL.
+* **DevOps/Tools:** Git, Docker, PostgreSQL.
 * **Data Science:** Pandas, NumPy, Scikit-Learn.
 
 ---
