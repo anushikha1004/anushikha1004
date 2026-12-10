@@ -1,13 +1,20 @@
-## Hi there 👋
+# Hi, I'm Anushikha Upadhyay
 
-# Hi, I'm Anushikha Upadhyay 👋
-### MSc Computer Science Graduate | Full-Stack & Python Developer
+### Python Developer | Data Analyst | Backend & Data Engineering Enthusiast
 
-I build scalable backend systems and data-driven applications. My work bridges the gap between **Machine Learning research** and **Production-ready APIs**.
+MSc Computer Science graduate with 4+ years of commercial experience in Python, SQL, data analysis, reporting automation and backend development.
 
----
+I build Python applications, REST APIs and data-driven solutions, with an interest in data engineering, machine learning and cloud technologies.
+
 
 ### 🚀 Featured Projects
+
+#### [TechHire – IT Job Board Platform](https://it-job-board.vercel.app)
+
+- **Tech:** Python, FastAPI, React, JavaScript, Firebase, Node.js, Vercel.
+- **The Goal:** A web-based recruitment platform connecting technology professionals with job opportunities and recruiters.
+- **Key Features:** Job discovery, candidate and recruiter workflows, job filtering and saved jobs.
+- **Live Demo:** https://it-job-board.vercel.app
 
 #### [Diabetic Prediction API](https://github.com/anushikha1004/diabetes_detection)
 * **Tech:** Python, FastAPI, Scikit-Learn, Docker.
